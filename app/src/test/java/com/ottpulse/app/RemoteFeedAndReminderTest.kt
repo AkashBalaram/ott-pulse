@@ -157,4 +157,35 @@ class RemoteFeedAndReminderTest {
         val eveningNow = LocalDateTime.of(2026, 12, 26, 20, 0)
         assertEquals(13 * 60L, ReminderScheduler.computeInitialDelayMinutes(targetHour = 9, now = eveningNow))
     }
+
+    @Test
+    fun checks24HourSyncStalenessAndAutoSyncEligibility() {
+        val bundled = com.ottpulse.app.data.AppSettings(
+            activeSource = com.ottpulse.app.data.FeedSource.BUNDLED,
+            autoSyncEnabled = true
+        )
+        assertEquals(false, bundled.canAutoSync)
+
+        val tmdb = bundled.copy(
+            activeSource = com.ottpulse.app.data.FeedSource.TMDB,
+            tmdbApiKey = "demo-key"
+        )
+        assertTrue(tmdb.canAutoSync)
+        assertTrue(tmdb.isSyncStale(nowMillis = 1_000_000L))
+
+        val now = 100L * 60L * 60L * 1000L
+        val fresh = tmdb.copy(lastSyncEpochMillis = now - (12L * 60L * 60L * 1000L))
+        assertEquals(false, fresh.isSyncStale(nowMillis = now))
+
+        val expired = tmdb.copy(lastSyncEpochMillis = now - com.ottpulse.app.data.AppSettings.TWENTY_FOUR_HOURS_MILLIS)
+        assertTrue(expired.isSyncStale(nowMillis = now))
+    }
+
+    @Test
+    fun retriesTransientSyncFailuresButNotConfigErrors() {
+        assertTrue(com.ottpulse.app.reminders.DailySyncWorker.shouldRetryFailure("TMDB sync failed: HTTP 503", runAttemptCount = 0))
+        assertEquals(false, com.ottpulse.app.reminders.DailySyncWorker.shouldRetryFailure("TMDB sync failed: HTTP 503", runAttemptCount = 2))
+        assertEquals(false, com.ottpulse.app.reminders.DailySyncWorker.shouldRetryFailure("Enter your TMDB v3 API key in Settings first.", runAttemptCount = 0))
+        assertEquals(false, com.ottpulse.app.reminders.DailySyncWorker.shouldRetryFailure("Enter a valid http:// or https:// JSON feed URL.", runAttemptCount = 0))
+    }
 }

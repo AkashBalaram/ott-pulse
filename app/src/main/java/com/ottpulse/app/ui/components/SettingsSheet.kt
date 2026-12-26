@@ -417,6 +417,80 @@ fun SettingsSheet(
                 }
             }
 
+            if (draft.activeSource != FeedSource.BUNDLED) {
+                Surface(
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(14.dp),
+                    color = OttColors.SurfaceElevated,
+                    border = BorderStroke(1.dp, OttColors.Border)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Auto-sync every 24 hours",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = OttColors.TextPrimary,
+                                    fontWeight = FontWeight.Bold
+                                )
+                                Text(
+                                    text = "Refreshes OTT releases & posters daily in the background",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = OttColors.TextMuted
+                                )
+                            }
+                            Switch(
+                                checked = draft.autoSyncEnabled,
+                                onCheckedChange = { enabled ->
+                                    val updated = draft.copy(autoSyncEnabled = enabled)
+                                    draft = updated
+                                    onSaveSettings(updated)
+                                },
+                                colors = SwitchDefaults.colors(
+                                    checkedThumbColor = OttColors.Background,
+                                    checkedTrackColor = OttColors.Gold,
+                                    uncheckedTrackColor = OttColors.Surface
+                                )
+                            )
+                        }
+
+                        if (draft.autoSyncEnabled) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text(
+                                    text = "Sync on Wi-Fi only",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = OttColors.TextSecondary
+                                )
+                                Switch(
+                                    checked = draft.wifiOnlySync,
+                                    onCheckedChange = { wifiOnly ->
+                                        val updated = draft.copy(wifiOnlySync = wifiOnly)
+                                        draft = updated
+                                        onSaveSettings(updated)
+                                    },
+                                    colors = SwitchDefaults.colors(
+                                        checkedThumbColor = OttColors.Background,
+                                        checkedTrackColor = OttColors.Gold,
+                                        uncheckedTrackColor = OttColors.Surface
+                                    )
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
             if (draft.lastSyncTimestamp.isNotBlank()) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,

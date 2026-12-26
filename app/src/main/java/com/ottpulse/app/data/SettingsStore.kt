@@ -22,11 +22,29 @@ data class AppSettings(
     val watchmodeApiKey: String = "",
     val customJsonUrl: String = "",
     val watchRegion: String = "IN",
+    val autoSyncEnabled: Boolean = true,
+    val wifiOnlySync: Boolean = false,
     val remindersEnabled: Boolean = false,
     val reminderMode: ReminderMode = ReminderMode.DAILY_ALL,
     val reminderHour: Int = 9,
-    val lastSyncTimestamp: String = ""
-)
+    val lastSyncTimestamp: String = "",
+    val lastSyncEpochMillis: Long = 0L
+) {
+    val canAutoSync: Boolean
+        get() = autoSyncEnabled && activeSource != FeedSource.BUNDLED
+
+    fun isSyncStale(
+        nowMillis: Long = System.currentTimeMillis(),
+        maxAgeMillis: Long = TWENTY_FOUR_HOURS_MILLIS
+    ): Boolean {
+        if (lastSyncEpochMillis <= 0L) return true
+        return (nowMillis - lastSyncEpochMillis) >= maxAgeMillis
+    }
+
+    companion object {
+        const val TWENTY_FOUR_HOURS_MILLIS: Long = 24L * 60L * 60L * 1000L
+    }
+}
 
 class SettingsStore(context: Context) {
     private val prefs: SharedPreferences =
@@ -47,10 +65,13 @@ class SettingsStore(context: Context) {
             watchmodeApiKey = prefs.getString(KEY_WATCHMODE, "").orEmpty(),
             customJsonUrl = prefs.getString(KEY_CUSTOM_URL, "").orEmpty(),
             watchRegion = prefs.getString(KEY_WATCH_REGION, "IN").orEmpty().ifBlank { "IN" },
+            autoSyncEnabled = prefs.getBoolean(KEY_AUTO_SYNC_ENABLED, true),
+            wifiOnlySync = prefs.getBoolean(KEY_WIFI_ONLY_SYNC, false),
             remindersEnabled = prefs.getBoolean(KEY_REMINDERS_ENABLED, false),
             reminderMode = mode,
             reminderHour = prefs.getInt(KEY_REMINDER_HOUR, 9).coerceIn(0, 23),
-            lastSyncTimestamp = prefs.getString(KEY_LAST_SYNC, "").orEmpty()
+            lastSyncTimestamp = prefs.getString(KEY_LAST_SYNC, "").orEmpty(),
+            lastSyncEpochMillis = prefs.getLong(KEY_LAST_SYNC_EPOCH, 0L)
         )
     }
 
@@ -61,10 +82,13 @@ class SettingsStore(context: Context) {
             .putString(KEY_WATCHMODE, settings.watchmodeApiKey.trim())
             .putString(KEY_CUSTOM_URL, settings.customJsonUrl.trim())
             .putString(KEY_WATCH_REGION, settings.watchRegion.trim().uppercase().ifBlank { "IN" })
+            .putBoolean(KEY_AUTO_SYNC_ENABLED, settings.autoSyncEnabled)
+            .putBoolean(KEY_WIFI_ONLY_SYNC, settings.wifiOnlySync)
             .putBoolean(KEY_REMINDERS_ENABLED, settings.remindersEnabled)
             .putString(KEY_REMINDER_MODE, settings.reminderMode.name)
             .putInt(KEY_REMINDER_HOUR, settings.reminderHour.coerceIn(0, 23))
             .putString(KEY_LAST_SYNC, settings.lastSyncTimestamp)
+            .putLong(KEY_LAST_SYNC_EPOCH, settings.lastSyncEpochMillis)
             .apply()
     }
 
@@ -80,6 +104,7 @@ class SettingsStore(context: Context) {
         prefs.edit()
             .remove(KEY_CACHED_JSON)
             .putString(KEY_LAST_SYNC, "")
+            .putLong(KEY_LAST_SYNC_EPOCH, 0L)
             .apply()
     }
 
@@ -90,10 +115,13 @@ class SettingsStore(context: Context) {
         private const val KEY_WATCHMODE = "watchmode_api_key"
         private const val KEY_CUSTOM_URL = "custom_json_url"
         private const val KEY_WATCH_REGION = "watch_region"
+        private const val KEY_AUTO_SYNC_ENABLED = "auto_sync_enabled"
+        private const val KEY_WIFI_ONLY_SYNC = "wifi_only_sync"
         private const val KEY_REMINDERS_ENABLED = "reminders_enabled"
         private const val KEY_REMINDER_MODE = "reminder_mode"
         private const val KEY_REMINDER_HOUR = "reminder_hour"
         private const val KEY_LAST_SYNC = "last_sync_timestamp"
+        private const val KEY_LAST_SYNC_EPOCH = "last_sync_epoch_millis"
         private const val KEY_CACHED_JSON = "cached_catalog_json"
     }
 }

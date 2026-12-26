@@ -3,10 +3,11 @@
 A native **Kotlin + Jetpack Compose (Material 3)** Android app that tracks daily OTT movie releases across every day of every month, with a focus on **Indian** (Hindi, Telugu, Tamil, Malayalam, Bengali, Kannada) and **Hollywood** films.
 
 ## Download APK
-- **[OTT-Pulse-v1.1.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.1.0-debug.apk)** (Latest, Android 8.0+) — adds real **movie poster thumbnails** beside movie names across Calendar, Every Day, Search, Watchlist, and Details (with automatic offline fallback), plus the `developed by akashbalaram` intro splash screen, WorkManager reminders, and live TMDB/Watchmode/JSON sync.
-- Previous build: [OTT-Pulse-v1.0.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.0.0-debug.apk)
+- **[OTT-Pulse-v1.2.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.2.0-debug.apk)** (Latest, Android 8.0+) — adds **automatic 24-hour background syncing** via `WorkManager` (with Wi-Fi-only toggle and stale-cache refresh on launch & before reminders), plus real movie poster thumbnails, `developed by akashbalaram` intro splash screen, daily reminders, and TMDB/Watchmode/JSON live feeds.
+- Previous builds: [v1.1.0](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.1.0-debug.apk) • [v1.0.0](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.0.0-debug.apk)
 
 ## Features
+- **Automatic 24-Hour Background Sync (`WorkManager`)**: When **TMDB**, **Watchmode**, or a **Custom JSON URL** is configured, `DailySyncWorker` automatically refreshes OTT release dates, platforms, and posters every **24 hours** (configurable **Wi-Fi only** toggle in Settings). Also silently refreshes on app open if cached data is >24h old and before morning reminder alerts if >23h old.
 - **Movie Poster Thumbnails**: Real theatrical movie posters loaded and cached with **Coil** (`52/69` curated releases preloaded with verified Wikipedia posters; TMDB/Watchmode sync automatically pulls poster URLs), shown beside every movie name across **all** screens with seamless stylized gradient monogram fallback.
 - **Intro Splash Screen**: Animated dark cinema opening displaying **`developed by akashbalaram`** (auto-transitions after ~2.2s, or tap anywhere to skip).
 - **Monthly Release Calendar**: Interactive month grid with color-coded release dots for **Indian** and **Hollywood** drops and per-day release counts. Tap any date to see all movies releasing that day.

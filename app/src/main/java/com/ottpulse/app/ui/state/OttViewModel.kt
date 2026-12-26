@@ -12,6 +12,7 @@ import com.ottpulse.app.data.RemoteFeedClient
 import com.ottpulse.app.data.SettingsStore
 import com.ottpulse.app.data.SyncResult
 import com.ottpulse.app.data.WatchlistStore
+import com.ottpulse.app.reminders.AutoSyncScheduler
 import com.ottpulse.app.reminders.NotificationHelper
 import com.ottpulse.app.reminders.ReminderDigest
 import com.ottpulse.app.reminders.ReminderScheduler
@@ -87,6 +88,7 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
         if (settings.remindersEnabled) {
             ReminderScheduler.scheduleDaily(appContext, settings.reminderHour)
         }
+        AutoSyncScheduler.syncForSettings(appContext, settings)
 
         val today = LocalDate.now()
         val curatedMonths = repository.allMovies.map { it.yearMonth }.distinct().sorted()
@@ -110,7 +112,27 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
             sourceNote = repository.sourceNote,
             curatedMonths = curatedMonths
         )
+        if (settings.canAutoSync && settings.isSyncStale()) {
+            syncLiveFeedSilently(settings)
+        }
         return recompute(base)
+    }
+
+    private fun syncLiveFeedSilently(settings: AppSettings) {
+        viewModelScope.launch {
+            val result = RemoteFeedClient.sync(settings, YearMonth.now())
+            if (result is SyncResult.Success) {
+                val stamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("dd MMM, HH:mm"))
+                val syncedSettings = settings.copy(
+                    lastSyncTimestamp = stamp,
+                    lastSyncEpochMillis = System.currentTimeMillis()
+                )
+                settingsStore.saveCachedCatalogJson(result.catalogJson)
+                settingsStore.save(syncedSettings)
+                repository = MovieRepository.fromJson(result.catalogJson)
+                _uiState.update { state -> recompute(state.copy(settings = syncedSettings)) }
+            }
+        }
     }
 
     private fun recompute(state: OttUiState): OttUiState {
@@ -265,6 +287,7 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
         } else {
             ReminderScheduler.cancel(appContext)
         }
+        AutoSyncScheduler.syncForSettings(appContext, updated)
         _uiState.update { it.copy(settings = updated) }
     }
 
@@ -278,8 +301,12 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
                 is SyncResult.Success -> {
                     settingsStore.saveCachedCatalogJson(result.catalogJson)
                     val stamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("dd MMM, HH:mm"))
-                    val syncedSettings = targetSettings.copy(lastSyncTimestamp = stamp)
+                    val syncedSettings = targetSettings.copy(
+                        lastSyncTimestamp = stamp,
+                        lastSyncEpochMillis = System.currentTimeMillis()
+                    )
                     settingsStore.save(syncedSettings)
+                    AutoSyncScheduler.syncForSettings(appContext, syncedSettings)
                     repository = MovieRepository.fromJson(result.catalogJson)
                     val firstDate = repository.allMovies.firstOrNull()?.releaseDate ?: _uiState.value.selectedDate
                     _uiState.update { state ->
@@ -289,7 +316,8 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
                                 currentMonth = YearMonth.from(firstDate),
                                 selectedDate = firstDate,
                                 isSyncing = false,
-                                syncMessage = "Synced ${result.movieCount} releases from ${result.sourceLabel}.",
+                                syncMessage = "Synced ${result.movieCount} releases from ${result.sourceLabel}." +
+                                    if (syncedSettings.canAutoSync) " Auto-sync scheduled every 24h." else "",
                                 syncIsError = false,
                                 platformFilter = null,
                                 languageFilter = null
@@ -315,9 +343,11 @@ class OttViewModel(application: Application) : AndroidViewModel(application) {
         settingsStore.clearCachedCatalog()
         val updated = _uiState.value.settings.copy(
             activeSource = FeedSource.BUNDLED,
-            lastSyncTimestamp = ""
+            lastSyncTimestamp = "",
+            lastSyncEpochMillis = 0L
         )
         settingsStore.save(updated)
+        AutoSyncScheduler.cancel(appContext)
         repository = MovieRepository.fromContext(appContext)
         _uiState.update { state ->
             recompute(

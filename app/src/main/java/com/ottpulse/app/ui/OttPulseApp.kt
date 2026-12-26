@@ -219,7 +219,11 @@ fun OttPulseApp(viewModel: OttViewModel = viewModel()) {
                         color = OttColors.Gold
                     )
                     Text(
-                        text = "Tap the gear icon in the top bar anytime to turn on daily WorkManager release reminders or sync live feeds from TMDB, Watchmode, or your own JSON URL.",
+                        text = if (state.settings.canAutoSync) {
+                            "Auto-sync is ON (every 24 hours${if (state.settings.wifiOnlySync) ", Wi-Fi only" else ""}). Tap the gear icon to adjust reminders or sync immediately."
+                        } else {
+                            "Tap the gear icon in the top bar anytime to turn on daily reminders or switch to TMDB, Watchmode, or a Custom JSON URL with automatic 24-hour syncing."
+                        },
                         style = MaterialTheme.typography.bodyMedium
                     )
                 }
