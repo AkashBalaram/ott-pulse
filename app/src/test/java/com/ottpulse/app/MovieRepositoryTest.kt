@@ -75,4 +75,13 @@ class MovieRepositoryTest {
         assertTrue(teluguDec.isNotEmpty())
         assertTrue(teluguDec.all { it.languages.contains("Telugu") })
     }
+
+    @Test
+    fun posterUrlsAreParsedAndPopulated() {
+        val repo = loadBundledRepository()
+        val withPosters = repo.allMovies.count { it.posterUrl.startsWith("https://") }
+        assertTrue("Expected most curated movies to include https posterUrl, found $withPosters", withPosters >= 40)
+        val haiwaan = repo.search("haiwaan").first()
+        assertTrue(haiwaan.posterUrl.startsWith("https://"))
+    }
 }

@@ -3,9 +3,11 @@
 A native **Kotlin + Jetpack Compose (Material 3)** Android app that tracks daily OTT movie releases across every day of every month, with a focus on **Indian** (Hindi, Telugu, Tamil, Malayalam, Bengali, Kannada) and **Hollywood** films.
 
 ## Download APK
-- **[OTT-Pulse-v1.0.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.0.0-debug.apk)** (`19 MB`, Android 8.0+) — includes the `developed by akashbalaram` intro splash screen, monthly calendar, every-day list, search bar, WorkManager reminders, and live TMDB/Watchmode/JSON sync.
+- **[OTT-Pulse-v1.1.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.1.0-debug.apk)** (Latest, Android 8.0+) — adds real **movie poster thumbnails** beside movie names across Calendar, Every Day, Search, Watchlist, and Details (with automatic offline fallback), plus the `developed by akashbalaram` intro splash screen, WorkManager reminders, and live TMDB/Watchmode/JSON sync.
+- Previous build: [OTT-Pulse-v1.0.0-debug.apk](https://github.com/AkashBalaram/ott-pulse/raw/main/releases/OTT-Pulse-v1.0.0-debug.apk)
 
 ## Features
+- **Movie Poster Thumbnails**: Real theatrical movie posters loaded and cached with **Coil** (`52/69` curated releases preloaded with verified Wikipedia posters; TMDB/Watchmode sync automatically pulls poster URLs), shown beside every movie name across **all** screens with seamless stylized gradient monogram fallback.
 - **Intro Splash Screen**: Animated dark cinema opening displaying **`developed by akashbalaram`** (auto-transitions after ~2.2s, or tap anywhere to skip).
 - **Monthly Release Calendar**: Interactive month grid with color-coded release dots for **Indian** and **Hollywood** drops and per-day release counts. Tap any date to see all movies releasing that day.
 - **Every Day Timeline**: Scrollable day-by-day view covering every single day (`1..31`) of any month, with a toggle to show all days or only release days and one-tap bookmarking.

@@ -36,11 +36,15 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.SubcomposeAsyncImage
+import coil.request.ImageRequest
 import com.ottpulse.app.data.MovieRelease
 import com.ottpulse.app.data.RegionFilter
 import com.ottpulse.app.ui.theme.OttColors
@@ -339,42 +343,83 @@ fun PosterTile(
     modifier: Modifier = Modifier
 ) {
     val accent = OttColors.posterAccent(movie.palette)
+    val corner = if (width < 48.dp) 8.dp else 12.dp
+    val shape = RoundedCornerShape(corner)
+    val context = LocalContext.current
+
     Box(
         modifier = modifier
             .width(width)
             .height(height)
-            .clip(RoundedCornerShape(12.dp))
+            .clip(shape)
             .background(OttColors.posterGradient(movie.palette))
-            .border(1.dp, accent.copy(alpha = 0.35f), RoundedCornerShape(12.dp))
-            .padding(6.dp)
+            .border(1.dp, accent.copy(alpha = 0.35f), shape)
     ) {
-        Text(
-            text = if (movie.region == RegionFilter.INDIAN) "IND" else "HWD",
-            fontSize = 9.sp,
-            fontWeight = FontWeight.Bold,
-            color = accent.copy(alpha = 0.9f),
-            modifier = Modifier.align(Alignment.TopStart)
-        )
+        if (movie.posterUrl.isNotBlank()) {
+            val request = ImageRequest.Builder(context)
+                .data(movie.posterUrl)
+                .crossfade(true)
+                .setHeader("User-Agent", "OttPulseAndroidApp/1.0 (https://github.com/AkashBalaram/ott-pulse)")
+                .build()
+            SubcomposeAsyncImage(
+                model = request,
+                contentDescription = "${movie.title} poster",
+                contentScale = ContentScale.Crop,
+                modifier = Modifier
+                    .width(width)
+                    .height(height),
+                loading = {
+                    PosterFallbackContent(movie = movie, compact = width < 48.dp)
+                },
+                error = {
+                    PosterFallbackContent(movie = movie, compact = width < 48.dp)
+                }
+            )
+        } else {
+            PosterFallbackContent(movie = movie, compact = width < 48.dp)
+        }
+    }
+}
+
+@Composable
+private fun PosterFallbackContent(movie: MovieRelease, compact: Boolean) {
+    val accent = OttColors.posterAccent(movie.palette)
+    Box(
+        modifier = Modifier
+            .background(OttColors.posterGradient(movie.palette))
+            .padding(if (compact) 4.dp else 6.dp)
+    ) {
+        if (!compact) {
+            Text(
+                text = if (movie.region == RegionFilter.INDIAN) "IND" else "HWD",
+                fontSize = 9.sp,
+                fontWeight = FontWeight.Bold,
+                color = accent.copy(alpha = 0.9f),
+                modifier = Modifier.align(Alignment.TopStart)
+            )
+        }
         Text(
             text = movie.initials,
-            fontSize = 22.sp,
+            fontSize = if (compact) 14.sp else 22.sp,
             fontWeight = FontWeight.ExtraBold,
             color = Color.White.copy(alpha = 0.92f),
             modifier = Modifier.align(Alignment.Center)
         )
-        Box(
-            modifier = Modifier
-                .align(Alignment.BottomStart)
-                .clip(RoundedCornerShape(4.dp))
-                .background(Color.Black.copy(alpha = 0.45f))
-                .padding(horizontal = 4.dp, vertical = 2.dp)
-        ) {
-            Text(
-                text = movie.primaryLanguage.take(3).uppercase(),
-                fontSize = 9.sp,
-                fontWeight = FontWeight.Bold,
-                color = Color.White
-            )
+        if (!compact) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.BottomStart)
+                    .clip(RoundedCornerShape(4.dp))
+                    .background(Color.Black.copy(alpha = 0.45f))
+                    .padding(horizontal = 4.dp, vertical = 2.dp)
+            ) {
+                Text(
+                    text = movie.primaryLanguage.take(3).uppercase(),
+                    fontSize = 9.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = Color.White
+                )
+            }
         }
     }
 }

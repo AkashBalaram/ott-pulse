@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.sp
 import com.ottpulse.app.data.MovieRelease
 import com.ottpulse.app.data.RegionFilter
 import com.ottpulse.app.ui.components.MonthNavigatorHeader
+import com.ottpulse.app.ui.components.PosterTile
 import com.ottpulse.app.ui.components.RegionAndPlatformFilters
 import com.ottpulse.app.ui.state.OttUiState
 import com.ottpulse.app.ui.theme.OttColors
@@ -272,14 +273,20 @@ private fun DayScheduleRow(
                                 .clip(RoundedCornerShape(10.dp))
                                 .background(OttColors.SurfaceElevated)
                                 .clickable { onMovieClick(movie) }
-                                .padding(horizontal = 10.dp, vertical = 9.dp),
+                                .padding(horizontal = 8.dp, vertical = 8.dp),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
+                            PosterTile(
+                                movie = movie,
+                                width = 38.dp,
+                                height = 54.dp
+                            )
+                            Spacer(modifier = Modifier.width(10.dp))
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
-                                    .padding(end = 8.dp),
+                                    .padding(end = 6.dp),
                                 verticalArrangement = Arrangement.spacedBy(2.dp)
                             ) {
                                 Text(

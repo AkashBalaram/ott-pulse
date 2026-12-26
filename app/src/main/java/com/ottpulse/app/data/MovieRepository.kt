@@ -168,7 +168,8 @@ class MovieRepository(private val catalog: MovieCatalog) {
                         cast = entry.cast.orEmpty(),
                         synopsis = entry.synopsis.orEmpty(),
                         rating = entry.rating?.takeIf { it.isNotBlank() } ?: "TBD",
-                        palette = entry.palette?.takeIf { it.isNotBlank() } ?: "indigo"
+                        palette = entry.palette?.takeIf { it.isNotBlank() } ?: "indigo",
+                        posterUrl = entry.posterUrl?.trim().orEmpty()
                     )
                 }.getOrNull()
             }

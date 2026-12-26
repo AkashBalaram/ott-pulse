@@ -208,6 +208,8 @@ object RemoteFeedClient {
                 val voteAvg = obj.get("vote_average")?.asDouble ?: 0.0
                 val rating = if (voteAvg > 0.0) String.format(java.util.Locale.US, "%.1f", voteAvg) else "TBD"
                 val palette = PALETTES[kotlin.math.abs(id.hashCode()) % PALETTES.size]
+                val posterPath = obj.get("poster_path")?.takeIf { !it.isJsonNull }?.asString.orEmpty()
+                val posterUrl = if (posterPath.isNotBlank()) "https://image.tmdb.org/t/p/w342$posterPath" else ""
 
                 RawMovieRelease(
                     id = "tmdb-$id",
@@ -223,7 +225,8 @@ object RemoteFeedClient {
                     cast = emptyList(),
                     synopsis = overview.ifBlank { "Live listing fetched from TMDB." },
                     rating = rating,
-                    palette = palette
+                    palette = palette,
+                    posterUrl = posterUrl
                 )
             }.getOrNull()
         }
@@ -257,6 +260,9 @@ object RemoteFeedClient {
                 val isIndian = indianLangCodes.contains(origLangCode)
                 val lang = LANG_MAP[origLangCode] ?: if (isIndian) "Hindi" else "English"
                 val palette = PALETTES[kotlin.math.abs(id.hashCode()) % PALETTES.size]
+                val posterUrl = obj.get("poster_url")?.takeIf { !it.isJsonNull }?.asString
+                    ?: obj.get("poster")?.takeIf { !it.isJsonNull }?.asString
+                    ?: ""
 
                 RawMovieRelease(
                     id = "wm-$id",
@@ -272,7 +278,8 @@ object RemoteFeedClient {
                     cast = emptyList(),
                     synopsis = "$title releases on $sourceName ($rawDate).",
                     rating = "TBD",
-                    palette = palette
+                    palette = palette,
+                    posterUrl = posterUrl
                 )
             }.getOrNull()
         }

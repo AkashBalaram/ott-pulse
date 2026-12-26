@@ -8,12 +8,20 @@
       "releaseDate": "2026-10-01",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Telugu"],
-      "genres": ["Comedy", "Horror"],
+      "languages": [
+        "Telugu"
+      ],
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
       "runtime": "2h 10m",
       "releaseType": "Premiere",
       "director": "Jithu Madhavan",
-      "cast": ["Soubin Shahir", "Arjun Ashokan"],
+      "cast": [
+        "Soubin Shahir",
+        "Arjun Ashokan"
+      ],
       "synopsis": "A group of bachelors dabble with a Ouija board in their rented house, setting off unpredictable and hilarious chaos.",
       "rating": "7.5",
       "palette": "indigo"
@@ -24,12 +32,19 @@
       "releaseDate": "2026-10-02",
       "platform": "Prime Video",
       "region": "Indian",
-      "languages": ["Telugu"],
-      "genres": ["Drama", "Mystery"],
+      "languages": [
+        "Telugu"
+      ],
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
       "runtime": "2h 14m",
       "releaseType": "Premiere",
       "director": "Santhosh Jagarlapudi",
-      "cast": ["Sumanth"],
+      "cast": [
+        "Sumanth"
+      ],
       "synopsis": "A gripping mystery unfolds around the legends and hidden secrets of the Mahendragiri hills.",
       "rating": "7.1",
       "palette": "teal"
@@ -40,15 +55,29 @@
       "releaseDate": "2026-10-08",
       "platform": "JioHotstar",
       "region": "Hollywood",
-      "languages": ["English", "Hindi", "Tamil", "Telugu"],
-      "genres": ["Action", "Fantasy"],
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "2h 05m",
       "releaseType": "Premiere",
       "director": "Simon McQuoid",
-      "cast": ["Karl Urban", "Joe Taslim", "Hiroyuki Sanada", "Tati Gabrielle"],
+      "cast": [
+        "Karl Urban",
+        "Joe Taslim",
+        "Hiroyuki Sanada",
+        "Tati Gabrielle"
+      ],
       "synopsis": "Earthrealm's champions join forces with Johnny Cage to confront the tyrannical Shao Kahn in a high-stakes interdimensional tournament.",
       "rating": "7.8",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Mortal_Kombat_II_%28film%29_poster.jpg"
     },
     {
       "id": "avengers-endgame-encore-2026",
@@ -56,15 +85,28 @@
       "releaseDate": "2026-11-13",
       "platform": "JioHotstar",
       "region": "Hollywood",
-      "languages": ["English", "Hindi", "Tamil", "Telugu"],
-      "genres": ["Action", "Sci-Fi"],
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
       "runtime": "3h 10m",
       "releaseType": "Special Edition",
       "director": "Anthony & Joe Russo",
-      "cast": ["Robert Downey Jr.", "Chris Evans", "Scarlett Johansson"],
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Scarlett Johansson"
+      ],
       "synopsis": "An extended digital encore release revisiting Earth's mightiest heroes' final stand with bonus footage and commentary.",
       "rating": "8.4",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8a/Avengers_Endgame_Encore_poster.jpg"
     },
     {
       "id": "anbil-avan-2026",
@@ -72,15 +114,24 @@
       "releaseDate": "2026-11-20",
       "platform": "SonyLIV",
       "region": "Indian",
-      "languages": ["Tamil"],
-      "genres": ["Romance", "Thriller"],
+      "languages": [
+        "Tamil"
+      ],
+      "genres": [
+        "Romance",
+        "Thriller"
+      ],
       "runtime": "2h 12m",
       "releaseType": "Premiere",
       "director": "K. V. Guhan",
-      "cast": ["Ashok Selvan", "Preethi Mukundhan"],
+      "cast": [
+        "Ashok Selvan",
+        "Preethi Mukundhan"
+      ],
       "synopsis": "A young couple moves to a quiet new town hoping for a fresh start, only to uncover troubling secrets behind their neighbors' smiles.",
       "rating": "7.4",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Anbil_Avan_Movie_Poster.jpeg"
     },
     {
       "id": "crazy-kalyanam-2026",
@@ -88,15 +139,23 @@
       "releaseDate": "2026-11-20",
       "platform": "Aha",
       "region": "Indian",
-      "languages": ["Telugu"],
-      "genres": ["Comedy", "Family"],
+      "languages": [
+        "Telugu"
+      ],
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
       "runtime": "2h 06m",
       "releaseType": "Premiere",
       "director": "S. Rao",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Two wildly mismatched families collide during a destination wedding where nothing goes according to plan.",
       "rating": "6.9",
-      "palette": "orange"
+      "palette": "orange",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/5/52/Crazy_Kalyanam_%282026%29_poster.jpg"
     },
     {
       "id": "manglik-2026",
@@ -104,12 +163,20 @@
       "releaseDate": "2026-11-20",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Bengali", "Hindi"],
-      "genres": ["Drama", "Thriller"],
+      "languages": [
+        "Bengali",
+        "Hindi"
+      ],
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
       "runtime": "2h 01m",
       "releaseType": "Premiere",
       "director": "Srijit Mukherji",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Streaming on Netflix and hoichoi, this intense family drama explores superstition, ambition, and unspoken truths.",
       "rating": "7.2",
       "palette": "rose"
@@ -120,12 +187,19 @@
       "releaseDate": "2026-11-20",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Comedy", "Crime"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "1h 58m",
       "releaseType": "Premiere",
       "director": "M. Sharma",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Three small-town friends hatch an absurd get-rich-quick scheme that spirals into a frantic overnight chase.",
       "rating": "6.8",
       "palette": "violet"
@@ -136,15 +210,27 @@
       "releaseDate": "2026-11-26",
       "platform": "Prime Video",
       "region": "Hollywood",
-      "languages": ["English", "Hindi", "Tamil", "Telugu"],
-      "genres": ["Action", "Adventure", "Sci-Fi"],
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
       "runtime": "2h 25m",
       "releaseType": "Premiere",
       "director": "Destin Daniel Cretton",
-      "cast": ["Tom Holland"],
+      "cast": [
+        "Tom Holland"
+      ],
       "synopsis": "Peter Parker begins a grounded new chapter in New York City while confronting rising street-level threats on his own.",
       "rating": "8.2",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg"
     },
     {
       "id": "trinity-2026",
@@ -152,15 +238,23 @@
       "releaseDate": "2026-12-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Sci-Fi", "Thriller"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
       "runtime": "2h 04m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A taut speculative thriller exploring loyalty, technology, and three intertwined lives racing against time.",
       "rating": "7.3",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/04/Trinity_TV_series_20206_poster.jpeg"
     },
     {
       "id": "street-fighter-2026",
@@ -168,15 +262,24 @@
       "releaseDate": "2026-12-01",
       "platform": "Prime Video",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Action", "Martial Arts"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Martial Arts"
+      ],
       "runtime": "1h 59m",
       "releaseType": "Premiere",
       "director": "Kitao Sakurai",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "World warriors clash in a global underground tournament packed with kinetic hand-to-hand combat.",
       "rating": "7.0",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d4/Street_Fighter_2026_film_poster.jpeg"
     },
     {
       "id": "the-man-with-the-bag-2026",
@@ -184,15 +287,26 @@
       "releaseDate": "2026-12-02",
       "platform": "Prime Video",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Action", "Comedy", "Holiday"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Comedy",
+        "Holiday"
+      ],
       "runtime": "1h 52m",
       "releaseType": "Premiere",
       "director": "Adam Shankman",
-      "cast": ["Arnold Schwarzenegger", "Alan Ritchson"],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Alan Ritchson"
+      ],
       "synopsis": "When Santa's magic bag is stolen, he turns to a retired thief on the naughty list to pull off an outrageous Christmas heist.",
       "rating": "7.1",
-      "palette": "emerald"
+      "palette": "emerald",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/8b/The_Man_with_the_Bag_poster.jpg"
     },
     {
       "id": "pride-and-prejudice-2026",
@@ -200,15 +314,24 @@
       "releaseDate": "2026-12-03",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Romance", "Period Drama"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Romance",
+        "Period Drama"
+      ],
       "runtime": "2h 15m",
       "releaseType": "Premiere",
       "director": "Euros Lyn",
-      "cast": ["Emma Corrin", "Jack Lowden"],
+      "cast": [
+        "Emma Corrin",
+        "Jack Lowden"
+      ],
       "synopsis": "A sumptuous new adaptation of Jane Austen's beloved story of sharp wit, class tension, and unlikely romance.",
       "rating": "7.9",
-      "palette": "rose"
+      "palette": "rose",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/ff/Pride_and_Prejudice_Netflix_poster.jpeg"
     },
     {
       "id": "scene-2026",
@@ -216,15 +339,27 @@
       "releaseDate": "2026-12-04",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Tamil", "Malayalam", "Telugu", "Hindi"],
-      "genres": ["Action", "Crime", "Comedy"],
+      "languages": [
+        "Tamil",
+        "Malayalam",
+        "Telugu",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Comedy"
+      ],
       "runtime": "2h 28m",
       "releaseType": "Premiere",
       "director": "Jithu Madhavan",
-      "cast": ["Suriya"],
+      "cast": [
+        "Suriya"
+      ],
       "synopsis": "A sharp, stylish South Indian entertainer combining swaggering action with razor-sharp comedic timing.",
       "rating": "8.1",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/Scene_%282026_film%29.jpg"
     },
     {
       "id": "o-saathi-re-2026",
@@ -232,12 +367,21 @@
       "releaseDate": "2026-12-04",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Romance", "Drama"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
       "runtime": "2h 09m",
       "releaseType": "Premiere",
       "director": "Arif Ali",
-      "cast": ["Aditi Rao Hydari", "Avinash Tiwary", "Arjun Rampal"],
+      "cast": [
+        "Aditi Rao Hydari",
+        "Avinash Tiwary",
+        "Arjun Rampal"
+      ],
       "synopsis": "Written and created by Imtiaz Ali, this soulful drama follows modern relationships tangled between longing and self-discovery.",
       "rating": "7.7",
       "palette": "violet"
@@ -248,15 +392,25 @@
       "releaseDate": "2026-12-04",
       "platform": "SonyLIV",
       "region": "Indian",
-      "languages": ["Telugu", "Tamil"],
-      "genres": ["Adventure", "Family", "Comedy"],
+      "languages": [
+        "Telugu",
+        "Tamil"
+      ],
+      "genres": [
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
       "runtime": "2h 03m",
       "releaseType": "Premiere",
       "director": "Srikar Nayan",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A nostalgic summer vacation in a lush village turns into an unforgettable adventure for a group of cousins.",
       "rating": "7.4",
-      "palette": "teal"
+      "palette": "teal",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b1/Summer_Holidays_%282026_film%29.jpeg"
     },
     {
       "id": "dalimb-2026",
@@ -264,15 +418,25 @@
       "releaseDate": "2026-12-04",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Malayalam", "Hindi", "Tamil"],
-      "genres": ["Psychological Thriller", "Mystery"],
+      "languages": [
+        "Malayalam",
+        "Hindi",
+        "Tamil"
+      ],
+      "genres": [
+        "Psychological Thriller",
+        "Mystery"
+      ],
       "runtime": "2h 08m",
       "releaseType": "Premiere",
       "director": "Priya Aven",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A moody psychological mystery where fragile memories collide with a dark crime lurking beneath the surface.",
       "rating": "7.6",
-      "palette": "rose"
+      "palette": "rose",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/33/Poster_of_Dalimb_%282026_film%29.jpeg"
     },
     {
       "id": "srimathi-2026",
@@ -280,12 +444,20 @@
       "releaseDate": "2026-12-04",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Telugu", "Kannada"],
-      "genres": ["Drama", "Family"],
+      "languages": [
+        "Telugu",
+        "Kannada"
+      ],
+      "genres": [
+        "Drama",
+        "Family"
+      ],
       "runtime": "2h 01m",
       "releaseType": "Premiere",
       "director": "ZEE5 Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A heartwarming portrait of resilience as a homemaker reclaims her voice and ambitions against family expectations.",
       "rating": "7.2",
       "palette": "indigo"
@@ -296,15 +468,24 @@
       "releaseDate": "2026-12-04",
       "platform": "Sun NXT",
       "region": "Indian",
-      "languages": ["Tamil", "Telugu"],
-      "genres": ["Action", "Crime"],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Crime"
+      ],
       "runtime": "2h 18m",
       "releaseType": "Premiere",
       "director": "Sun NXT Release",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Power struggles erupt across a coastal town when rival syndicates fight for control of a lucrative illicit trade.",
       "rating": "6.9",
-      "palette": "orange"
+      "palette": "orange",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/6a/Black_Gold_2026_poster.jpg"
     },
     {
       "id": "operation-kabul-2026",
@@ -312,12 +493,19 @@
       "releaseDate": "2026-12-04",
       "platform": "Lionsgate Play",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Action", "Thriller"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "2h 11m",
       "releaseType": "Premiere",
       "director": "Lionsgate Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A covert tactical unit races to execute a perilous extraction mission behind hostile lines.",
       "rating": "7.0",
       "palette": "amber"
@@ -328,15 +516,24 @@
       "releaseDate": "2026-12-04",
       "platform": "Sun NXT",
       "region": "Indian",
-      "languages": ["Tamil", "Malayalam"],
-      "genres": ["Action", "Spy"],
+      "languages": [
+        "Tamil",
+        "Malayalam"
+      ],
+      "genres": [
+        "Action",
+        "Spy"
+      ],
       "runtime": "2h 05m",
       "releaseType": "Premiere",
       "director": "Sun NXT Release",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "An undercover operative emerges from the shadows to dismantle a cross-border conspiracy.",
       "rating": "6.8",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/Secret_soldier_movie_grand_release_poster.jpeg/330px-Secret_soldier_movie_grand_release_poster.jpeg"
     },
     {
       "id": "bad-day-2026",
@@ -344,15 +541,26 @@
       "releaseDate": "2026-12-11",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Action", "Comedy"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
       "runtime": "1h 48m",
       "releaseType": "Premiere",
       "director": "Jake Szymanski",
-      "cast": ["Cameron Diaz", "Danielle Brooks", "Ed O'Neill"],
+      "cast": [
+        "Cameron Diaz",
+        "Danielle Brooks",
+        "Ed O'Neill"
+      ],
       "synopsis": "A single mother's already chaotic morning spirals into an outrageous gauntlet to keep one crucial promise to her daughter.",
       "rating": "7.1",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/f1/Bad_Day_poster.jpg"
     },
     {
       "id": "how-to-make-a-killing-2026",
@@ -360,15 +568,25 @@
       "releaseDate": "2026-12-11",
       "platform": "ZEE5",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Dark Comedy", "Crime", "Thriller"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Dark Comedy",
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 30m",
       "releaseType": "Premiere",
       "director": "John Patton Ford",
-      "cast": ["Glen Powell"],
+      "cast": [
+        "Glen Powell"
+      ],
       "synopsis": "Disowned from a vast fortune, a charming blue-collar heir plots a razor-witted scheme to reclaim his family's inheritance.",
       "rating": "7.8",
-      "palette": "violet"
+      "palette": "violet",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/47/How_to_Make_a_Killing_poster.jpg"
     },
     {
       "id": "bhogi-2026",
@@ -376,15 +594,27 @@
       "releaseDate": "2026-12-11",
       "platform": "Prime Video",
       "region": "Indian",
-      "languages": ["Telugu", "Tamil", "Hindi"],
-      "genres": ["Period Action", "Drama"],
+      "languages": [
+        "Telugu",
+        "Tamil",
+        "Hindi"
+      ],
+      "genres": [
+        "Period Action",
+        "Drama"
+      ],
       "runtime": "2h 32m",
       "releaseType": "Premiere",
       "director": "Sampath Nandi",
-      "cast": ["Sharwanand", "Anupama Parameswaran", "Dimple Hayathi"],
+      "cast": [
+        "Sharwanand",
+        "Anupama Parameswaran",
+        "Dimple Hayathi"
+      ],
       "synopsis": "Set against the turbulent socio-cultural landscape of the late 1960s, a fiery rebel stands up for his village's dignity.",
       "rating": "7.6",
-      "palette": "orange"
+      "palette": "orange",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Bhogi_%28film%29_poster.jpg"
     },
     {
       "id": "prahaar-ujjwal-nikam-2026",
@@ -392,15 +622,26 @@
       "releaseDate": "2026-12-11",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Biographical", "Courtroom Drama"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Biographical",
+        "Courtroom Drama"
+      ],
       "runtime": "2h 24m",
       "releaseType": "Premiere",
       "director": "Avinash Arun",
-      "cast": ["Rajkummar Rao", "Wamiqa Gabbi", "Jaideep Ahlawat", "Sikander Kher"],
+      "cast": [
+        "Rajkummar Rao",
+        "Wamiqa Gabbi",
+        "Jaideep Ahlawat",
+        "Sikander Kher"
+      ],
       "synopsis": "A gripping biographical drama tracing landmark courtroom battles led by renowned public prosecutor Ujjwal Nikam.",
       "rating": "8.3",
-      "palette": "indigo"
+      "palette": "indigo",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a0/Prahaar-_The_Untold_Story_of_Ujjwal_Nikam_film_poster.jpg"
     },
     {
       "id": "aaram-2026",
@@ -408,12 +649,21 @@
       "releaseDate": "2026-12-11",
       "platform": "SonyLIV",
       "region": "Indian",
-      "languages": ["Malayalam", "Tamil", "Hindi"],
-      "genres": ["Crime", "Thriller"],
+      "languages": [
+        "Malayalam",
+        "Tamil",
+        "Hindi"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 06m",
       "releaseType": "Premiere",
       "director": "Rajeesh Parameswaran",
-      "cast": ["Saiju Kurup"],
+      "cast": [
+        "Saiju Kurup"
+      ],
       "synopsis": "A quiet coastal town is rattled by a perplexing disappearance, pulling a weathered investigator into a web of half-truths.",
       "rating": "7.5",
       "palette": "cyan"
@@ -424,15 +674,24 @@
       "releaseDate": "2026-12-11",
       "platform": "JioHotstar",
       "region": "Indian",
-      "languages": ["Telugu"],
-      "genres": ["Action", "Romance", "Thriller"],
+      "languages": [
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
       "runtime": "2h 18m",
       "releaseType": "Premiere",
       "director": "Mahesh Uppala",
-      "cast": ["Aniesh Reddy"],
+      "cast": [
+        "Aniesh Reddy"
+      ],
       "synopsis": "A passionate romance collides with dangerous rivalries when an impulsive young man refuses to back down.",
       "rating": "7.0",
-      "palette": "teal"
+      "palette": "teal",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/ad/Itllu_Arjuna.jpg"
     },
     {
       "id": "john-doe-2026",
@@ -440,15 +699,25 @@
       "releaseDate": "2026-12-11",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Tamil", "Telugu", "Hindi"],
-      "genres": ["Psychological Drama", "Mystery"],
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "genres": [
+        "Psychological Drama",
+        "Mystery"
+      ],
       "runtime": "2h 11m",
       "releaseType": "Premiere",
       "director": "Madhumita",
-      "cast": ["Arjun Das"],
+      "cast": [
+        "Arjun Das"
+      ],
       "synopsis": "An unidentified stranger arrives at a city hospital with fragments of a forgotten life—and clues to an unsolved crime.",
       "rating": "7.9",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/7/72/John_Doe_film_poster.JPG"
     },
     {
       "id": "garfield-2026",
@@ -456,15 +725,26 @@
       "releaseDate": "2026-12-11",
       "platform": "JioHotstar",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Animation", "Comedy", "Family"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
       "runtime": "1h 41m",
       "releaseType": "Premiere",
       "director": "Mark Dindal",
-      "cast": ["Chris Pratt", "Samuel L. Jackson"],
+      "cast": [
+        "Chris Pratt",
+        "Samuel L. Jackson"
+      ],
       "synopsis": "The Monday-hating, lasagna-loving cat leaves the couch behind for a wild outdoor adventure.",
       "rating": "6.5",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/The_Garfield_Movie_2024_poster.jpg"
     },
     {
       "id": "ramayana-rise-of-a-legend-2026",
@@ -472,15 +752,30 @@
       "releaseDate": "2026-12-17",
       "platform": "JioHotstar",
       "region": "Indian",
-      "languages": ["Hindi", "Tamil", "Telugu", "Kannada", "Malayalam"],
-      "genres": ["Mythological", "Epic", "Action"],
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam"
+      ],
+      "genres": [
+        "Mythological",
+        "Epic",
+        "Action"
+      ],
       "runtime": "3h 15m",
       "releaseType": "Digital Rental / Premiere",
       "director": "Nitesh Tiwari",
-      "cast": ["Ranbir Kapoor", "Sai Pallavi", "Yash"],
+      "cast": [
+        "Ranbir Kapoor",
+        "Sai Pallavi",
+        "Yash"
+      ],
       "synopsis": "The monumental epic retelling comes home to streaming with extended visual grandeur and multi-language audio.",
       "rating": "8.7",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg"
     },
     {
       "id": "chor-nikal-ke-bhaga-2-2026",
@@ -488,15 +783,24 @@
       "releaseDate": "2026-12-17",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Heist", "Crime", "Thriller"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Heist",
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 04m",
       "releaseType": "Premiere",
       "director": "Ajay Singh",
-      "cast": ["Yami Gautam"],
+      "cast": [
+        "Yami Gautam"
+      ],
       "synopsis": "A master thief returns for an audacious new heist packed with double-crosses and mid-air suspense.",
       "rating": "7.4",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/Chor_Nikal_Ke_Bhaga_film_poster.jpg"
     },
     {
       "id": "ray-gunn-2026",
@@ -504,15 +808,25 @@
       "releaseDate": "2026-12-18",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Animation", "Sci-Fi", "Noir"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Noir"
+      ],
       "runtime": "1h 59m",
       "releaseType": "Premiere",
       "director": "Brad Bird",
-      "cast": ["Ensemble Voice Cast"],
+      "cast": [
+        "Ensemble Voice Cast"
+      ],
       "synopsis": "In a retro-futuristic metropolis, the last human private investigator takes on a sprawling neon-lit conspiracy.",
       "rating": "8.0",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Ray_Gunn_poster.jpg"
     },
     {
       "id": "operation-mole-2026",
@@ -520,15 +834,28 @@
       "releaseDate": "2026-12-18",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Tamil", "Telugu", "Hindi", "Malayalam", "Kannada"],
-      "genres": ["Espionage", "Action", "Thriller"],
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Hindi",
+        "Malayalam",
+        "Kannada"
+      ],
+      "genres": [
+        "Espionage",
+        "Action",
+        "Thriller"
+      ],
       "runtime": "2h 26m",
       "releaseType": "Premiere",
       "director": "M. Thirukumaran",
-      "cast": ["Dhanush"],
+      "cast": [
+        "Dhanush"
+      ],
       "synopsis": "A pan-Indian espionage thriller where a deep-cover intelligence agent hunts a double agent inside his own agency.",
       "rating": "8.1",
-      "palette": "emerald"
+      "palette": "emerald",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3a/O.M_Operation_Mole.jpg"
     },
     {
       "id": "sathyavan-savithiri-2026",
@@ -536,15 +863,25 @@
       "releaseDate": "2026-12-18",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Tamil", "Telugu", "Hindi"],
-      "genres": ["Drama", "Romance"],
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
       "runtime": "2h 15m",
       "releaseType": "Premiere",
       "director": "ZEE5 Release",
-      "cast": ["Keerthy Suresh"],
+      "cast": [
+        "Keerthy Suresh"
+      ],
       "synopsis": "A contemporary tale of unwavering devotion as a fiercely determined woman fights fate to save her loved one.",
       "rating": "7.3",
-      "palette": "rose"
+      "palette": "rose",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/2d/Sathyavan_Savithri_2026.jpg"
     },
     {
       "id": "love-scam-aur-dhokha-2026",
@@ -552,12 +889,20 @@
       "releaseDate": "2026-12-18",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Romance", "Comedy", "Crime"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "1h 56m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Dating apps meet small-time con artists in a breezy caper about modern romance gone hilariously sideways.",
       "rating": "6.7",
       "palette": "violet"
@@ -568,12 +913,19 @@
       "releaseDate": "2026-12-18",
       "platform": "JioHotstar",
       "region": "Indian",
-      "languages": ["Tamil"],
-      "genres": ["Comedy", "Slice of Life"],
+      "languages": [
+        "Tamil"
+      ],
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
       "runtime": "2h 02m",
       "releaseType": "Premiere",
       "director": "JioHotstar Release",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Sun-drenched streets and quirky locals frame a light-hearted comedy set along the coast of Pondicherry.",
       "rating": "7.0",
       "palette": "teal"
@@ -584,12 +936,20 @@
       "releaseDate": "2026-12-18",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Tamil", "Telugu"],
-      "genres": ["Action", "Crime"],
+      "languages": [
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Crime"
+      ],
       "runtime": "2h 20m",
       "releaseType": "Premiere",
       "director": "Venkat Mohan",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A rogue cop bends every rule in the book to dismantle a deeply entrenched syndicate.",
       "rating": "6.9",
       "palette": "orange"
@@ -600,15 +960,23 @@
       "releaseDate": "2026-12-18",
       "platform": "Prime Video",
       "region": "Indian",
-      "languages": ["Tamil"],
-      "genres": ["Drama", "Family"],
+      "languages": [
+        "Tamil"
+      ],
+      "genres": [
+        "Drama",
+        "Family"
+      ],
       "runtime": "2h 05m",
       "releaseType": "Premiere",
       "director": "Prime Release",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "An emotional father-son bond is tested across generations in rural Tamil Nadu.",
       "rating": "7.4",
-      "palette": "indigo"
+      "palette": "indigo",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c4/Appa_Kutty.jpg"
     },
     {
       "id": "girls-like-girls-2026",
@@ -616,15 +984,23 @@
       "releaseDate": "2026-12-19",
       "platform": "JioHotstar",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Coming-of-Age", "Romance"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Coming-of-Age",
+        "Romance"
+      ],
       "runtime": "1h 46m",
       "releaseType": "Premiere",
       "director": "Hayley Kiyoko",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A vibrant coming-of-age romance exploring identity, courage, and first love during an unforgettable summer.",
       "rating": "7.2",
-      "palette": "rose"
+      "palette": "rose",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9f/Girls_Like_Girls_poster.jpeg"
     },
     {
       "id": "one-night-only-2026",
@@ -632,15 +1008,23 @@
       "releaseDate": "2026-12-21",
       "platform": "JioHotstar",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Comedy", "Romance"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "1h 50m",
       "releaseType": "Premiere",
       "director": "Will Gluck",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Two strangers cross paths on one chaotic holiday evening where every missed train brings them closer together.",
       "rating": "6.8",
-      "palette": "violet"
+      "palette": "violet",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a9/One_Night_Only_poster.jpg"
     },
     {
       "id": "cliff-booth-2026",
@@ -648,15 +1032,25 @@
       "releaseDate": "2026-12-23",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Action", "Crime", "Thriller"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 21m",
       "releaseType": "Premiere",
       "director": "David Fincher",
-      "cast": ["Brad Pitt"],
+      "cast": [
+        "Brad Pitt"
+      ],
       "synopsis": "Written by Quentin Tarantino and directed by David Fincher, Brad Pitt returns as Hollywood stuntman-turned-fixer Cliff Booth in a stylish 1970s underworld caper.",
       "rating": "8.5",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg"
     },
     {
       "id": "adhure-hum-adhure-tum-2026",
@@ -664,15 +1058,23 @@
       "releaseDate": "2026-12-24",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Rom-Com", "Drama"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Rom-Com",
+        "Drama"
+      ],
       "runtime": "1h 59m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A tender urban romantic comedy about two imperfect people discovering that timing is everything.",
       "rating": "7.2",
-      "palette": "rose"
+      "palette": "rose",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9e/Adhure_Hum_Adhure_Tum.jpg"
     },
     {
       "id": "pehla-pyaar-doosri-baar-2026",
@@ -680,12 +1082,19 @@
       "releaseDate": "2026-12-24",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Rom-Com", "Drama"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Rom-Com",
+        "Drama"
+      ],
       "runtime": "2h 22m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Years after drifting apart, college sweethearts get an unexpected second chance over one festive week.",
       "rating": "8.4",
       "palette": "indigo"
@@ -696,15 +1105,28 @@
       "releaseDate": "2026-12-24",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Malayalam", "Tamil", "Telugu", "Kannada", "Hindi"],
-      "genres": ["Crime", "Mystery", "Drama"],
+      "languages": [
+        "Malayalam",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Hindi"
+      ],
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Drama"
+      ],
       "runtime": "2h 32m",
       "releaseType": "Premiere",
       "director": "Malayalam Thriller",
-      "cast": ["Kunchacko Boban"],
+      "cast": [
+        "Kunchacko Boban"
+      ],
       "synopsis": "A tense investigative mystery where a single hidden witness holds the key to unraveling a decades-old cover-up.",
       "rating": "7.6",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Hail_Mary_Movie_Malayalam_Poster.jpg/330px-Hail_Mary_Movie_Malayalam_Poster.jpg"
     },
     {
       "id": "haiwaan-2026",
@@ -712,15 +1134,31 @@
       "releaseDate": "2026-12-25",
       "platform": "SonyLIV",
       "region": "Indian",
-      "languages": ["Hindi", "Tamil", "Telugu", "Malayalam", "Bengali", "Marathi"],
-      "genres": ["Action", "Thriller"],
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Bengali",
+        "Marathi"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "2h 29m",
       "releaseType": "Premiere",
       "director": "Priyadarshan",
-      "cast": ["Akshay Kumar", "Saif Ali Khan", "Boman Irani", "Shriya Pilgaonkar"],
+      "cast": [
+        "Akshay Kumar",
+        "Saif Ali Khan",
+        "Boman Irani",
+        "Shriya Pilgaonkar"
+      ],
       "synopsis": "A visually impaired elevator operator finds himself locked in a deadly game of cat-and-mouse with a ruthless killer in this sleek remake of Oppam.",
       "rating": "7.9",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/ae/Haiwaan_film_poster.jpg"
     },
     {
       "id": "aakasamlo-oka-tara-2026",
@@ -728,15 +1166,28 @@
       "releaseDate": "2026-12-25",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Telugu", "Tamil", "Kannada", "Malayalam", "Hindi"],
-      "genres": ["Romantic Drama", "Family"],
+      "languages": [
+        "Telugu",
+        "Tamil",
+        "Kannada",
+        "Malayalam",
+        "Hindi"
+      ],
+      "genres": [
+        "Romantic Drama",
+        "Family"
+      ],
       "runtime": "2h 39m",
       "releaseType": "Premiere",
       "director": "Pavan Sadineni",
-      "cast": ["Dulquer Salmaan", "Satvika Veeravalli"],
+      "cast": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli"
+      ],
       "synopsis": "A luminous romantic drama celebrating dreams, second chances, and the quiet magic of finding someone who truly sees you.",
       "rating": "8.6",
-      "palette": "indigo"
+      "palette": "indigo",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg"
     },
     {
       "id": "vrushakarma-2026",
@@ -744,15 +1195,30 @@
       "releaseDate": "2026-12-25",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Telugu", "Tamil", "Kannada", "Malayalam", "Hindi"],
-      "genres": ["Mythological", "Fantasy", "Thriller"],
+      "languages": [
+        "Telugu",
+        "Tamil",
+        "Kannada",
+        "Malayalam",
+        "Hindi"
+      ],
+      "genres": [
+        "Mythological",
+        "Fantasy",
+        "Thriller"
+      ],
       "runtime": "2h 50m",
       "releaseType": "Premiere",
       "director": "Karthik Dandu",
-      "cast": ["Naga Chaitanya", "Meenakshi Chaudhary", "Sparsh Srivastava"],
+      "cast": [
+        "Naga Chaitanya",
+        "Meenakshi Chaudhary",
+        "Sparsh Srivastava"
+      ],
       "synopsis": "Ancient prophecy collides with modern danger in a sweeping supernatural adventure steeped in folklore.",
       "rating": "6.4",
-      "palette": "violet"
+      "palette": "violet",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/e/ef/Vrushakarma_%28film%29_poster.jpg"
     },
     {
       "id": "vishakha-2026",
@@ -760,12 +1226,22 @@
       "releaseDate": "2026-12-25",
       "platform": "JioHotstar",
       "region": "Indian",
-      "languages": ["Telugu", "Tamil", "Hindi", "Malayalam"],
-      "genres": ["Crime Thriller", "Drama"],
+      "languages": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "Malayalam"
+      ],
+      "genres": [
+        "Crime Thriller",
+        "Drama"
+      ],
       "runtime": "2h 14m",
       "releaseType": "Premiere",
       "director": "JioHotstar Special",
-      "cast": ["Kajal Aggarwal"],
+      "cast": [
+        "Kajal Aggarwal"
+      ],
       "synopsis": "A fierce investigator steps into the criminal underworld of Visakhapatnam to untangle a chilling network of secrets.",
       "rating": "7.5",
       "palette": "cyan"
@@ -776,15 +1252,27 @@
       "releaseDate": "2026-12-25",
       "platform": "Netflix",
       "region": "Indian",
-      "languages": ["Malayalam", "Tamil", "Telugu", "Hindi"],
-      "genres": ["Fantasy", "Adventure", "Comedy"],
+      "languages": [
+        "Malayalam",
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Comedy"
+      ],
       "runtime": "2h 16m",
       "releaseType": "Premiere",
       "director": "Malayalam Original",
-      "cast": ["Sandeep Pradeep"],
+      "cast": [
+        "Sandeep Pradeep"
+      ],
       "synopsis": "An ordinary dreamer stumbles onto extraordinary cosmic quirks in this inventive Malayalam fantasy adventure.",
       "rating": "7.7",
-      "palette": "emerald"
+      "palette": "emerald",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/60/Cosmic_Samson_Movie_Poster.jpg"
     },
     {
       "id": "ghost-soldier-2026",
@@ -792,15 +1280,24 @@
       "releaseDate": "2026-12-25",
       "platform": "Prime Video",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Action", "Thriller"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "1h 32m",
       "releaseType": "Premiere",
       "director": "Prime Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A disavowed special-ops veteran vanishes off the grid only to return for one final covert reckoning.",
       "rating": "6.8",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c4/Ghost_Soldier_poster.jpeg"
     },
     {
       "id": "spa-weekend-2026",
@@ -808,15 +1305,22 @@
       "releaseDate": "2026-12-25",
       "platform": "Prime Video",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Comedy"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Comedy"
+      ],
       "runtime": "1h 38m",
       "releaseType": "Premiere",
       "director": "Prime Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "A luxury wellness retreat promises relaxation until buried rivalries derail the entire holiday weekend.",
       "rating": "6.4",
-      "palette": "teal"
+      "palette": "teal",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/09/Spa_Weekend_poster.jpg"
     },
     {
       "id": "the-trust-2026",
@@ -824,12 +1328,19 @@
       "releaseDate": "2026-12-26",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Thriller", "Drama"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
       "runtime": "1h 54m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Power, paranoia, and hidden allegiances collide when an elite family estate opens its vault.",
       "rating": "7.1",
       "palette": "amber"
@@ -840,15 +1351,27 @@
       "releaseDate": "2027-01-01",
       "platform": "JioHotstar",
       "region": "Indian",
-      "languages": ["Malayalam", "Tamil", "Telugu", "Hindi"],
-      "genres": ["Occult Thriller", "Fantasy", "Action"],
+      "languages": [
+        "Malayalam",
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "genres": [
+        "Occult Thriller",
+        "Fantasy",
+        "Action"
+      ],
       "runtime": "2h 22m",
       "releaseType": "Premiere",
       "director": "Jithin K. Jose",
-      "cast": ["Jayasurya"],
+      "cast": [
+        "Jayasurya"
+      ],
       "synopsis": "An atmospheric Malayalam occult fantasy thriller pitting ancient sorcery against relentless suspense.",
       "rating": "7.8",
-      "palette": "violet"
+      "palette": "violet",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/3c/Mayan_Chapter-1_theatrical_release_poster.jpg"
     },
     {
       "id": "knives-out-2027",
@@ -856,15 +1379,27 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Mystery", "Crime", "Comedy"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Comedy"
+      ],
       "runtime": "2h 10m",
       "releaseType": "Catalog Arrival",
       "director": "Rian Johnson",
-      "cast": ["Daniel Craig", "Ana de Armas", "Chris Evans"],
+      "cast": [
+        "Daniel Craig",
+        "Ana de Armas",
+        "Chris Evans"
+      ],
       "synopsis": "Detective Benoit Blanc investigates the suspicious death of a wealthy crime novelist surrounded by his scheming family.",
       "rating": "7.9",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/1/1f/Knives_Out_poster.jpeg"
     },
     {
       "id": "blade-runner-2049-2027",
@@ -872,15 +1407,24 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Sci-Fi", "Noir"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Noir"
+      ],
       "runtime": "2h 44m",
       "releaseType": "Catalog Arrival",
       "director": "Denis Villeneuve",
-      "cast": ["Ryan Gosling", "Harrison Ford"],
+      "cast": [
+        "Ryan Gosling",
+        "Harrison Ford"
+      ],
       "synopsis": "A young blade runner unearths a long-buried secret with the potential to plunge society into chaos.",
       "rating": "8.0",
-      "palette": "orange"
+      "palette": "orange",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9b/Blade_Runner_2049_poster.png"
     },
     {
       "id": "atomic-blonde-2027",
@@ -888,15 +1432,25 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Action", "Spy", "Thriller"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Action",
+        "Spy",
+        "Thriller"
+      ],
       "runtime": "1h 55m",
       "releaseType": "Catalog Arrival",
       "director": "David Leitch",
-      "cast": ["Charlize Theron", "James McAvoy"],
+      "cast": [
+        "Charlize Theron",
+        "James McAvoy"
+      ],
       "synopsis": "An elite MI6 agent navigates a ruthless Cold War espionage ring in 1989 Berlin.",
       "rating": "6.7",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/b/b5/Atomic_Blonde_poster.jpg"
     },
     {
       "id": "men-in-black-2027",
@@ -904,15 +1458,26 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Sci-Fi", "Comedy", "Action"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Comedy",
+        "Action"
+      ],
       "runtime": "1h 38m",
       "releaseType": "Catalog Arrival",
       "director": "Barry Sonnenfeld",
-      "cast": ["Will Smith", "Tommy Lee Jones"],
+      "cast": [
+        "Will Smith",
+        "Tommy Lee Jones"
+      ],
       "synopsis": "Two agents of a top-secret organization monitor and police extraterrestrial life hidden on Earth.",
       "rating": "7.3",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/f/fb/Men_in_Black_Poster.jpg"
     },
     {
       "id": "seven-2027",
@@ -920,15 +1485,25 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Crime", "Thriller", "Mystery"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
       "runtime": "2h 07m",
       "releaseType": "Catalog Arrival",
       "director": "David Fincher",
-      "cast": ["Brad Pitt", "Morgan Freeman"],
+      "cast": [
+        "Brad Pitt",
+        "Morgan Freeman"
+      ],
       "synopsis": "Two detectives hunt a methodical serial killer whose crimes mirror the seven deadly sins.",
       "rating": "8.6",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/68/Seven_%28movie%29_poster.jpg"
     },
     {
       "id": "schindlers-list-2027",
@@ -936,15 +1511,25 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Historical", "Drama"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Historical",
+        "Drama"
+      ],
       "runtime": "3h 15m",
       "releaseType": "Catalog Arrival",
       "director": "Steven Spielberg",
-      "cast": ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
+      "cast": [
+        "Liam Neeson",
+        "Ben Kingsley",
+        "Ralph Fiennes"
+      ],
       "synopsis": "The unforgettable true story of industrialist Oskar Schindler, who risked everything to save over a thousand lives.",
       "rating": "9.0",
-      "palette": "slate"
+      "palette": "slate",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/Schindler%27s_List_movie.jpg"
     },
     {
       "id": "sully-2027",
@@ -952,15 +1537,24 @@
       "releaseDate": "2027-01-01",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Biography", "Drama"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
       "runtime": "1h 36m",
       "releaseType": "Catalog Arrival",
       "director": "Clint Eastwood",
-      "cast": ["Tom Hanks", "Aaron Eckhart"],
+      "cast": [
+        "Tom Hanks",
+        "Aaron Eckhart"
+      ],
       "synopsis": "The miraculous Hudson River landing of Flight 1549 and the harrowing investigation that followed.",
       "rating": "7.4",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/8/82/Sully_xxlg.jpeg"
     },
     {
       "id": "in-time-2027",
@@ -968,15 +1562,24 @@
       "releaseDate": "2027-01-04",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Sci-Fi", "Thriller"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
       "runtime": "1h 49m",
       "releaseType": "Catalog Arrival",
       "director": "Andrew Niccol",
-      "cast": ["Justin Timberlake", "Amanda Seyfried"],
+      "cast": [
+        "Justin Timberlake",
+        "Amanda Seyfried"
+      ],
       "synopsis": "In a future where time is currency, a framed man fights to break the elite's monopoly on eternity.",
       "rating": "6.7",
-      "palette": "emerald"
+      "palette": "emerald",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/4b/In_Time_poster.jpg"
     },
     {
       "id": "pans-labyrinth-2027",
@@ -984,15 +1587,25 @@
       "releaseDate": "2027-01-07",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["Spanish", "English"],
-      "genres": ["Dark Fantasy", "Drama"],
+      "languages": [
+        "Spanish",
+        "English"
+      ],
+      "genres": [
+        "Dark Fantasy",
+        "Drama"
+      ],
       "runtime": "1h 58m",
       "releaseType": "Catalog Arrival",
       "director": "Guillermo del Toro",
-      "cast": ["Ivana Baquero", "Sergi López"],
+      "cast": [
+        "Ivana Baquero",
+        "Sergi López"
+      ],
       "synopsis": "A young girl enters a haunting subterranean labyrinth of mythical tests in post-war Spain.",
       "rating": "8.2",
-      "palette": "emerald"
+      "palette": "emerald",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/6/67/Pan%27s_Labyrinth.jpg"
     },
     {
       "id": "baawri-2027",
@@ -1000,12 +1613,22 @@
       "releaseDate": "2027-01-08",
       "platform": "Prime Video",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Crime Drama", "Mystery", "Comedy"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Crime Drama",
+        "Mystery",
+        "Comedy"
+      ],
       "runtime": "2h 08m",
       "releaseType": "Premiere",
       "director": "Anupam Sinha & Maqbool Khan",
-      "cast": ["Taapsee Pannu", "Sakshi Tanwar", "Saurabh Shukla"],
+      "cast": [
+        "Taapsee Pannu",
+        "Sakshi Tanwar",
+        "Saurabh Shukla"
+      ],
       "synopsis": "A sharp sub-inspector and her spirited junior investigate a string of suspicious deaths in rural Rajasthan.",
       "rating": "TBD",
       "palette": "teal"
@@ -1016,15 +1639,23 @@
       "releaseDate": "2027-01-08",
       "platform": "ZEE5",
       "region": "Indian",
-      "languages": ["Hindi"],
-      "genres": ["Crime", "Thriller"],
+      "languages": [
+        "Hindi"
+      ],
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 05m",
       "releaseType": "Premiere",
       "director": "Bikas Ranjan Mishra",
-      "cast": ["Huma Qureshi"],
+      "cast": [
+        "Huma Qureshi"
+      ],
       "synopsis": "An investigating officer confronts entrenched silence and power while uncovering the truth in a remote town.",
       "rating": "TBD",
-      "palette": "violet"
+      "palette": "violet",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/d9/Bayaan_film_poster.jpg"
     },
     {
       "id": "ink-2027",
@@ -1032,15 +1663,23 @@
       "releaseDate": "2027-01-08",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Drama", "Biography"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Drama",
+        "Biography"
+      ],
       "runtime": "2h 12m",
       "releaseType": "Premiere",
       "director": "Danny Boyle",
-      "cast": ["Ensemble Cast"],
+      "cast": [
+        "Ensemble Cast"
+      ],
       "synopsis": "Adapted from James Graham's hit stage play, two mavericks transform a struggling 1969 London paper into a tabloid juggernaut.",
       "rating": "TBD",
-      "palette": "crimson"
+      "palette": "crimson",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/Ink_poster.jpg"
     },
     {
       "id": "jules-2027",
@@ -1048,15 +1687,25 @@
       "releaseDate": "2027-01-09",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Sci-Fi", "Comedy", "Drama"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "1h 27m",
       "releaseType": "Catalog Arrival",
       "director": "Marc Turtletaub",
-      "cast": ["Ben Kingsley", "Jane Curtin"],
+      "cast": [
+        "Ben Kingsley",
+        "Jane Curtin"
+      ],
       "synopsis": "An elderly man's quiet suburban routine turns extraordinary after a UFO crash-lands in his backyard.",
       "rating": "6.8",
-      "palette": "cyan"
+      "palette": "cyan",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/28/Jules_poster.png"
     },
     {
       "id": "the-take-2027",
@@ -1064,15 +1713,26 @@
       "releaseDate": "2027-01-15",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Heist", "Crime", "Thriller"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Heist",
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "2h 18m",
       "releaseType": "Premiere",
       "director": "Fernando Meirelles",
-      "cast": ["Robert Pattinson", "Denzel Washington"],
+      "cast": [
+        "Robert Pattinson",
+        "Denzel Washington"
+      ],
       "synopsis": "A former Army captain is recruited by a legendary master thief to pull off an audacious heist at Manhattan's richest bank.",
       "rating": "TBD",
-      "palette": "amber"
+      "palette": "amber",
+      "posterUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Take_2027_poster.jpg"
     },
     {
       "id": "great-tinder-revenge-2027",
@@ -1080,12 +1740,19 @@
       "releaseDate": "2027-01-22",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English"],
-      "genres": ["Documentary", "Crime"],
+      "languages": [
+        "English"
+      ],
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
       "runtime": "1h 42m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Documentary Feature"],
+      "cast": [
+        "Documentary Feature"
+      ],
       "synopsis": "Victims of a brazen digital romance scam unite to turn the tables and expose the mastermind.",
       "rating": "TBD",
       "palette": "rose"
@@ -1096,12 +1763,21 @@
       "releaseDate": "2027-01-29",
       "platform": "Netflix",
       "region": "Hollywood",
-      "languages": ["English", "Hindi"],
-      "genres": ["Rom-Com", "Fantasy"],
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Rom-Com",
+        "Fantasy"
+      ],
       "runtime": "1h 52m",
       "releaseType": "Premiere",
       "director": "Netflix Original",
-      "cast": ["Millie Bobby Brown", "Gabriel LaBelle"],
+      "cast": [
+        "Millie Bobby Brown",
+        "Gabriel LaBelle"
+      ],
       "synopsis": "Two college students panic—and spark—when their phones mysteriously start receiving photos from 10 years in their married future.",
       "rating": "TBD",
       "palette": "indigo"

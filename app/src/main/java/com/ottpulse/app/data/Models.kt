@@ -30,7 +30,8 @@ data class RawMovieRelease(
     val cast: List<String>? = null,
     val synopsis: String? = null,
     val rating: String? = null,
-    val palette: String? = null
+    val palette: String? = null,
+    val posterUrl: String? = null
 )
 
 data class MovieRelease(
@@ -47,7 +48,8 @@ data class MovieRelease(
     val cast: List<String>,
     val synopsis: String,
     val rating: String,
-    val palette: String
+    val palette: String,
+    val posterUrl: String = ""
 ) {
     val primaryLanguage: String
         get() = languages.firstOrNull().orEmpty()
